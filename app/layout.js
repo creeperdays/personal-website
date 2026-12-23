@@ -1,4 +1,5 @@
 import Navbar from "./navbar";
+import Sidebar from "./sidebar";
 import './ui/global.css';
 
 export const metadata = {
@@ -11,10 +12,15 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className='container page background'>
-        <Navbar/>
-        {children}
-        </body>
+      <body className="background">
+        <div className="shell">
+          <Sidebar />
+          <main className="shell__main page container">
+            <Navbar/>
+            {children}
+          </main>
+        </div>
+    </body>
     </html>
   );
 }

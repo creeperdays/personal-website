@@ -1,0 +1,28 @@
+{
+  "projectName": "personal-website",
+  "description": "Add a responsive, collapsible sidebar to the personal website.",
+  "techStack": [
+    "Next.js 16",
+    "React 19",
+    "plain CSS"
+  ],
+  "milestones": [
+    {
+      "name": "Build Sidebar client component",
+      "status": "in-progress",
+      "sprints": []
+    },
+    {
+      "name": "Integrate sidebar into layout",
+      "status": "todo",
+      "sprints": []
+    },
+    {
+      "name": "Style responsive rail/drawer",
+      "status": "todo",
+      "sprints": []
+    }
+  ],
+  "createdAt": "2026-12-23T09:10:03.461Z",
+  "updatedAt": "2026-12-23T09:10:05.933Z"
+}

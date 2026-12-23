@@ -4,7 +4,15 @@
     --page-top-space: clamp(2rem, 6vw, 5rem);
     --background-colour: #F5F5F5;
     --text-colour: #303841;
-    --highlight-colour:#FF5722
+    --highlight-colour:#FF5722;
+    --sidebar-rail-width: 5rem;
+    --sidebar-open-width: 17rem;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }
 
 body {
@@ -84,9 +92,9 @@ p {
     outline-offset: 4px;
 }
 
- .site-header {
-     padding-block: 1rem;
-   }
+.site-header {
+    padding-block: 1rem;
+}
 
 .navbar {
     display: flex;
@@ -109,4 +117,36 @@ p {
   gap: 1rem;
   margin: 0;
   padding: 0;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.shell {
+    min-height: 100vh;
+}
+
+.sidebar {
+    position: fixed;
+    top: var(--page-top-space); 
+    left: 12rem;
+    width: 15rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    transition: width 200ms ease;
+    border-radius: 12px;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center; /* Adjusts which part of the photo stays visible */
 }
