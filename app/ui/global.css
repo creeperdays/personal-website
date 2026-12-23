@@ -1,0 +1,112 @@
+:root {
+    --page-gutter: 1rem;
+    --content-width: 35rem;
+    --page-top-space: clamp(2rem, 6vw, 5rem);
+    --background-colour: #F5F5F5;
+    --text-colour: #303841;
+    --highlight-colour:#FF5722
+}
+
+body {
+    margin: 0;
+    font-family: palantino;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-family: serif;
+}
+
+p {
+    max-width: 65ch;
+}
+
+.container {
+    width: min(
+    calc(100% - 2 * var(--page-gutter)),
+    var(--content-width)
+    );
+    margin-inline: auto;
+}
+
+.page {
+    padding-block-start: var(--page-top-space);
+    color: var(--text-colour)
+}
+
+.background {
+    background: var(--background-colour);
+}
+
+.navbar__link {
+    position: relative;
+    display: inline-block;
+    color: inherit;
+    text-decoration: none;
+    transition: color 180ms ease, transform 180ms ease;
+}
+
+.navbar__link:hover {
+    color: var(--highlight-colour);
+    transform: translateY(-2px);
+}
+
+
+.navbar__link::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -0.25rem;
+    left: 0;
+    height: 2px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 180ms ease;
+}
+
+.navbar__link:hover::after,
+.navbar__link:focus-visible::after {
+    transform: scaleX(1);
+}
+
+.navbar__link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+ .site-header {
+     padding-block: 1rem;
+   }
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 3rem;
+}
+
+.navbar-left {
+  list-style-type: none;
+  display: flex;
+  margin: 0;
+  justify-content: left;
+  padding: 0;
+}
+
+.navbar-right {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
