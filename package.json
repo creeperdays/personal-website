@@ -1,7 +1,8 @@
 {
   "scripts": {
-    "build": "next build",
-    "dev": "next dev",
+    "generate:posts": "node scripts/generate-posts.mjs",
+    "build": "node scripts/generate-posts.mjs && next build",
+    "dev": "node scripts/generate-posts.mjs && next dev",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",

@@ -1,0 +1,8 @@
+[
+  {
+    "slug": "test_blog",
+    "title": "My First Blog Post",
+    "date": "2026-12-24",
+    "contentHtml": "<p>Welcome to my new blog! Here is some <strong>bold text</strong> and a list:</p>\n<ul>\n<li>Fast static generation</li>\n<li>Easy to write in Markdown</li>\n</ul>\n"
+  }
+]
