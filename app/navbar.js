@@ -29,7 +29,6 @@ function NavbarRight() {
     return (
         <div>
             <ul className="navbar-right">
-                 <NavbarItem item="About" home={false}/>
                  <NavbarItem item="Projects" home={false}/>
                  <NavbarItem item="Posts" home={false}/>
             </ul>
