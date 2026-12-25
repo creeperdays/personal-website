@@ -10,10 +10,15 @@ export default async function PostPage({ params }) {
   const post = await getPostBySlug(slug);
 
   return (
-    <article>
-      <h1>{post.title}</h1>
-      <p>{post.date}</p>
-      <div dangerouslySetInnerHTML={{ __html: post.contentHtml }} />
+    <article className="post-article">
+      <header className="post-header">
+        <h1>{post.title}</h1>
+        <p className="post-date">{post.date}</p>
+      </header>
+      <div
+        className="post-content"
+        dangerouslySetInnerHTML={{ __html: post.contentHtml }}
+      />
     </article>
   );
 }

@@ -5,11 +5,13 @@ function PostList() {
     const posts = getSortedPosts(); 
 
     return (
-        <ul>
+        <ul className="post-list">
             {posts.map(({ slug, title, date }) => (
-                <li key={slug}>
-                    <Link href={`Projects/blogpages/${slug}`}>{title}</Link>
-                    <small> — {date}</small>
+                <li key={slug} className="post-item">
+                    <Link href={`/Projects/blogpages/${slug}`} className="post-link">
+                        {title}
+                    </Link>
+                    <small className="post-date">{date}</small>
                 </li>
             ))}
         </ul>
