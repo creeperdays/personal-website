@@ -1,2 +1,1 @@
-npm run build
-npx opennextjs-cloudflare preview
+npx opennextjs-cloudflare build && npx opennextjs-cloudflare preview

@@ -9,9 +9,9 @@ export default function HomePage() {
                 at the Australian National University. 
                 <br/>
                 <br/>
-                In computing, my main interest in systems programming including operating systems, high performance 
+                In computing, I am passionate about systems programming including operating systems, high performance 
                 computing and distributed systems. However, in general I love computers. At my employment I am currently focused 
-                on assisting developer operations, including maintaining database deployment and reliability and helping deploy analytics. 
+                on assisting developer operations, and helping deploy internal analytics. 
                 <br/>
                 <br/>
                 Apart from computing I enjoy books, hiking, music and the occasional game of League of Legends (not very good). I am usually not much 
